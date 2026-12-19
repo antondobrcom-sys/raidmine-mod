@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "raidmine",
+  "version": "1.0.0",
+  "name": "RaidMine Menu",
+  "description": "Меню ивентов и шахт RaidMine (Right Shift)",
+  "environment": "client",
+  "entrypoints": { "client": ["raidmine.RaidMineClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
